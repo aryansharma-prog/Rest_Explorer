@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <h1>🍽️ Food Explorer</h1>
+
+    <div class="filters">
+      <button id="Alcohol">Alcohol</button>
+      <button id="Rating">Top Rated</button>
+      <button id="Filters">Filters</button>
+    </div>
+  </header>
+
+  <!-- Filter Popup -->
+  <div id="filterPopup" class="popup hidden">
+    <div class="popup-content">
+      <h3>Sort By</h3>
+
+      <label>
+        <input type="radio" name="filterOption" value="rating" />
+        Rating
+      </label>
+
+      <label>
+        <input type="radio" name="filterOption" value="highLow" />
+        Cost: High to Low
+      </label>
+
+      <label>
+        <input type="radio" name="filterOption" value="costLowHigh" />
+        Cost: Low to High
+      </label>
+
+      <label>
+        <input type="radio" name="filterOption" value="distance" />
+        Distance
+      </label>
+
+      <button id="applyFilter">Apply</button>
+    </div>
+  </div>
+
+  <!-- Cards -->
+  <main id="root" class="container"></main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
